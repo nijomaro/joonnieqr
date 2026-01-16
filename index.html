@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Joonnie Morales | Professional Profile</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader-content">
+    <div class="arrow-wrapper">
+      <div class="blue-arrow"></div>
+    </div>
+    <p class="loader-text">ADDLEMAN</p>
+  </div>
+</div>
+
+<div class="profile-container">
+  <div class="glass-card">
+    
+    <div class="top-nav">
+      <button class="icon-btn" onclick="toggleMode()"><i class="bi bi-sun" id="theme-icon"></i></button>
+      <div class="pro-badge" onclick="handleLogoClick()">ADDLEMAN</div>
+      <div class="top-nav-right">
+        <button class="icon-btn" onclick="toggleThemeSelector()">
+          <div class="theme-gradient-icon"></div>
+        </button>
+        <button class="icon-btn" onclick="shareProfile()"><i class="bi bi-share"></i></button>
+      </div>
+    </div>
+
+    <!-- Theme Selector -->
+    <div id="theme-selector" class="theme-selector hidden">
+      <p class="theme-selector-title">CHOOSE THEME</p>
+      <div class="theme-options">
+        <button class="theme-option" onclick="applyTheme('light')">
+          <i class="bi bi-sun"></i>
+          <span>Light</span>
+        </button>
+        <button class="theme-option" onclick="applyTheme('dark')">
+          <i class="bi bi-moon-stars"></i>
+          <span>Dark</span>
+        </button>
+        <button class="theme-option" onclick="applyTheme('midnight')">
+          <i class="bi bi-moon-fill"></i>
+          <span>Midnight</span>
+        </button>
+      </div>
+    </div>
+
+    <header class="profile-header text-center">
+      <div class="avatar-wrapper">
+        <img src="j.jpg" alt="Joonnie Morales" class="avatar-img">
+      </div>
+      <h1 class="name">Joonnie F. Morales</h1>
+      <p class="subtitle">Web & Game Developer</p>
+      
+      <!-- View Counter -->
+      <div class="view-counter">
+        <span class="view-counter-label">👁️ Profile Views: </span>
+        <span class="view-counter-number" id="viewCount">1247</span>
+      </div>
+      
+      <div class="skill-tags">
+        <span class="tag tag-blue">React</span>
+        <span class="tag tag-purple">Unity</span>
+        <span class="tag tag-green">Node.js</span>
+      </div>
+    </header>
+
+    <nav class="profile-tabs">
+      <button class="tab-link active" onclick="openTab(event,'contact')">Contact</button>
+      <button class="tab-link" onclick="openTab(event,'portfolio')">Portfolio</button>
+      <button class="tab-link" onclick="openTab(event,'details')">Details</button>
+      <button class="tab-link" onclick="openTab(event,'message')">Message</button>
+    </nav>
+
+    <div class="dynamic-content">
+      
+      <div id="contact" class="tab-content active">
+        <div class="contact-grid">
+          <div class="info-card-modern" onclick="copyText('09069224276','Phone')">
+            <div class="icon-circle phone-bg"><i class="bi bi-telephone-fill"></i></div>
+            <div class="info-text">
+              <span class="label">Phone</span>
+              <span class="value">+63 906 922 4276</span>
+            </div>
+            <i class="bi bi-chevron-right arrow-hint"></i>
+          </div>
+
+          <a href="mailto:joonniemorales@gmail.com" class="info-card-modern">
+            <div class="icon-circle mail-bg"><i class="bi bi-envelope-at-fill"></i></div>
+            <div class="info-text">
+              <span class="label">Email</span>
+              <span class="value">joonniemorales@gmail.com</span>
+            </div>
+            <i class="bi bi-chevron-right arrow-hint"></i>
+          </a>
+        </div>
+
+        <div class="social-links-container">
+          <p class="section-tag">SOCIAL CHANNELS</p>
+          <div class="social-flex">
+            <a href="#" class="soc-pill github"><i class="bi bi-github"></i> GitHub</a>
+            <a href="#" class="soc-pill linkedin"><i class="bi bi-linkedin"></i> LinkedIn</a>
+            <a href="#" class="soc-pill facebook"><i class="bi bi-facebook"></i> Facebook</a>
+            <a href="https://wa.me/639069224276" class="soc-pill whatsapp"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+            <a href="viber://chat?number=639069224276" class="soc-pill viber"><i class="bi bi-chat-dots"></i> Viber</a>
+          </div>
+        </div>
+      </div>
+
+      <div id="portfolio" class="tab-content">
+        <!-- Featured Projects -->
+        <div class="featured-section">
+          <div class="featured-header">
+            <div class="featured-line"></div>
+            <h3>Featured Projects ⭐</h3>
+          </div>
+
+          <div class="featured-project">
+            <div class="featured-image">
+              <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop" alt="Pusakal Ming">
+              <div class="featured-badge">⭐ FEATURED</div>
+              <div class="category-badge"><i class="bi bi-controller"></i> Unity</div>
+            </div>
+            <div class="featured-content">
+              <h4>Pusakal Ming's Time Traveling Adventure</h4>
+              <p>An epic time-traveling adventure game featuring Pusakal Ming, a brave cat who journeys through different eras to save history. Features puzzle-solving, platforming mechanics, and rich storytelling.</p>
+              <div class="tech-tags">
+                <span class="tech-tag">Unity</span>
+                <span class="tech-tag">C#</span>
+                <span class="tech-tag">Game Design</span>
+                <span class="tech-tag">2D Animation</span>
+              </div>
+              <div class="highlights-grid">
+                <div class="highlight-item"><i class="bi bi-check-circle-fill"></i> 15+ Unique Time Periods</div>
+                <div class="highlight-item"><i class="bi bi-check-circle-fill"></i> Original Soundtrack</div>
+                <div class="highlight-item"><i class="bi bi-check-circle-fill"></i> 50+ Levels</div>
+                <div class="highlight-item"><i class="bi bi-check-circle-fill"></i> Multiple Endings</div>
+              </div>
+              <button class="btn-featured">View Details →</button>
+            </div>
+          </div>
+
+          <div class="featured-project">
+            <div class="featured-image">
+              <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=400&h=300&fit=crop" alt="BuzzEase">
+              <div class="featured-badge">⭐ FEATURED</div>
+              <div class="category-badge"><i class="bi bi-code-slash"></i> Web Development</div>
+            </div>
+            <div class="featured-content">
+              <h4>BuzzEase</h4>
+              <p>Revolutionary bus booking system designed for kiosk terminals. Streamlines the ticket purchasing process with an intuitive touch interface, real-time seat selection, and seamless payment integration.</p>
+              <div class="tech-tags">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Kiosk Integration</span>
+                <span class="tech-tag">Payment API</span>
+              </div>
+              <div class="highlights-grid">
+                <div class="highlight-item"><i class="bi bi-check-circle-fill"></i> Touch-Optimized UI</div>
+                <div class="highlight-item"><i class="bi bi-check-circle-fill"></i> Real-time Booking</div>
+                <div class="highlight-item"><i class="bi bi-check-circle-fill"></i> Multi-Payment Support</div>
+                <div class="highlight-item"><i class="bi bi-check-circle-fill"></i> Offline Mode</div>
+              </div>
+              <button class="btn-featured">View Details →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Other Projects -->
+        <p class="section-tag">OTHER PROJECTS</p>
+        <div class="portfolio-grid">
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <img src="https://images.unsplash.com/photo-1557821552-17105176677c?w=400&h=300&fit=crop" alt="E-Commerce">
+              <div class="portfolio-category"><i class="bi bi-code-slash"></i></div>
+            </div>
+            <div class="portfolio-info">
+              <h4>E-Commerce Platform</h4>
+              <div class="portfolio-tags">
+                <span>React</span>
+                <span>Node.js</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=400&h=300&fit=crop" alt="3D Game">
+              <div class="portfolio-category"><i class="bi bi-controller"></i></div>
+            </div>
+            <div class="portfolio-info">
+              <h4>3D Action Game</h4>
+              <div class="portfolio-tags">
+                <span>Unity</span>
+                <span>C#</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop" alt="Dashboard">
+              <div class="portfolio-category"><i class="bi bi-code-slash"></i></div>
+            </div>
+            <div class="portfolio-info">
+              <h4>Portfolio Dashboard</h4>
+              <div class="portfolio-tags">
+                <span>React</span>
+                <span>Tailwind</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <img src="https://images.unsplash.com/photo-1556438064-2d7646166914?w=400&h=300&fit=crop" alt="Puzzle Game">
+              <div class="portfolio-category"><i class="bi bi-controller"></i></div>
+            </div>
+            <div class="portfolio-info">
+              <h4>Mobile Puzzle Game</h4>
+              <div class="portfolio-tags">
+                <span>Unity</span>
+                <span>C#</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="details" class="tab-content">
+        <div class="skill-section">
+          <div class="skill-block">
+            <div class="skill-info">
+              <span>Web Development</span>
+              <strong id="webPercent">0%</strong>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill fill-web" id="webProgress">
+                <div class="progress-shimmer"></div>
+              </div>
+            </div>
+          </div>
+          <div class="skill-block">
+            <div class="skill-info">
+              <span>Unity Engine</span>
+              <strong id="unityPercent">0%</strong>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill fill-unity" id="unityProgress">
+                <div class="progress-shimmer"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="lock-screen" class="vault-container">
+          <div class="vault-header">
+            <i class="bi bi-shield-lock-fill vault-icon"></i>
+            <span class="vault-title">SECURE VAULT</span>
+          </div>
+          <div class="vault-input-area">
+            <input type="password" id="passcodeInput" maxlength="4" readonly placeholder="••••">
+            <div class="numpad">
+                <button onclick="pressNum('1')">1</button><button onclick="pressNum('2')">2</button><button onclick="pressNum('3')">3</button>
+                <button onclick="pressNum('4')">4</button><button onclick="pressNum('5')">5</button><button onclick="pressNum('6')">6</button>
+                <button onclick="pressNum('7')">7</button><button onclick="pressNum('8')">8</button><button onclick="pressNum('9')">9</button>
+                <button class="btn-clear" onclick="pressNum('C')">C</button><button onclick="pressNum('0')">0</button><button class="btn-go" onclick="unlockID()"><i class="bi bi-arrow-right-short"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div id="id-content" class="vault-results hidden">
+          <div class="unlock-badge">
+            <i class="bi bi-unlock-fill"></i>
+            <span>VAULT UNLOCKED</span>
+          </div>
+          <div class="id-item">
+            <span><i class="bi bi-person-vcard me-2"></i>SSS</span>
+            <strong>1234-5678-0000</strong>
+          </div>
+          <div class="id-item">
+            <span><i class="bi bi-house-door me-2"></i>Pag-IBIG</span>
+            <strong>1234-5678-0000</strong>
+          </div>
+          <div class="id-item">
+            <span><i class="bi bi-hash me-2"></i>TIN</span>
+            <strong>987-654-321</strong>
+          </div>
+          <div class="id-item">
+            <span><i class="bi bi-heart-pulse me-2"></i>PhilHealth</span>
+            <strong>1234-5678-0000</strong>
+          </div>
+          
+          <button class="btn-lock-vault" onclick="lockID()">
+            <i class="bi bi-lock-fill me-1"></i> RE-LOCK VAULT
+          </button>
+        </div>
+      </div>
+
+      <div id="message" class="tab-content">
+        <div class="message-container">
+          <p class="section-tag">GET IN TOUCH</p>
+          <div class="pro-form">
+            <div class="input-group-custom">
+              <i class="bi bi-person"></i>
+              <input type="text" placeholder="Full Name" required>
+            </div>
+            <div class="input-group-custom">
+              <i class="bi bi-envelope"></i>
+              <input type="email" placeholder="Email Address" required>
+            </div>
+            <div class="input-group-custom">
+              <i class="bi bi-chat-left-dots"></i>
+              <textarea rows="4" placeholder="Your message..." required></textarea>
+            </div>
+            <button type="button" onclick="sendMessage()" class="btn-send-modern">
+              <span>Send Message</span>
+              <i class="bi bi-send-fill"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="profile-footer">
+      <button class="btn-primary-blue" onclick="copyText('Joonnie Morales','Profile')">
+        <i class="bi bi-person-plus"></i> Save to Contacts
+      </button>
+    </footer>
+  </div>
+</div>
+
+<!-- Mini Game Modal -->
+<div id="game-modal" class="game-modal hidden">
+  <div class="game-content">
+    <h2>🎮 Click Challenge!</h2>
+    <p class="game-subtitle">Click the button as many times as you can in 10 seconds!</p>
+    <div class="game-score" id="gameScore">0</div>
+    <button id="gameButton" class="game-btn" onclick="handleGameClick()">Start Game</button>
+    <button class="game-close" onclick="closeGame()">Close</button>
+  </div>
+</div>
+
+<div id="toast">Synchronized</div>
+
+<script src="script.js"></script>
+</body>
+</html>
